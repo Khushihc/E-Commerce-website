@@ -1,0 +1,16 @@
+# Spring Boot / Maven
+backend/target/
+target/
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# Node modules
+node_modules/
+
+# IDE files
+.idea/
+.vscode/
